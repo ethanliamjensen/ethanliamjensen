@@ -100,6 +100,41 @@ final class Developer
 $developer = new Developer();
 ```
 
+## `whoami.py`
+
+```python
+from dataclasses import dataclass, field
+
+
+@dataclass
+class Developer:
+    role: str = "Analista de Sistemas • Desenvolvedor de Software"
+    languages: list[str] = field(default_factory=lambda: [
+        "PHP", "JavaScript", "TypeScript", "Java", "C", "C++", "Python", "SQL",
+    ])
+    php_stack: list[str] = field(default_factory=lambda: [
+        "Laravel", "Livewire (SSR)", "Blade", "Inertia", "Eloquent", "Composer", "Pest", "PHPUnit",
+    ])
+    other_stacks: list[str] = field(default_factory=lambda: [
+        "Node.js", "NestJS", "Express", "Spring Boot", "FastAPI", "Django",
+    ])
+    infrastructure: list[str] = field(default_factory=lambda: [
+        "Linux", "Docker", "Nginx", "Redes", "Suporte técnico", "CI/CD",
+    ])
+
+    def focus(self) -> dict[str, str]:
+        return {
+            "web": "PHP + Laravel (SSR com Livewire)",
+            "backends": "Node.js, Java, Python",
+            "low_level": "C/C++",
+            "databases": "MySQL, PostgreSQL, SQLite, MongoDB, Redis",
+            "infra_support": "Linux, Docker, Nginx, atendimento técnico",
+        }
+
+
+developer = Developer()
+```
+
 ## PHP + Laravel com SSR
 
 PHP é uma das minhas bases principais. Com **Laravel** construo aplicações completas — rotas, regras
