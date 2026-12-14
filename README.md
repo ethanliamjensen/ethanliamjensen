@@ -300,12 +300,12 @@ resto do stack.
     <td width="50%" valign="top">
       <h3>PHP + Laravel (SSR com Livewire)</h3>
       <p>Aplicações web com Laravel, Livewire (SSR), Blade, Eloquent, autenticação e banco de dados MySQL — do backend à interface.</p>
-      <p><a href="https://reinaldobarreto.github.io/portfolio-reinaldo/" target="_blank" rel="noreferrer">Abrir portfólio</a></p>
+      <p><a href="https://ethanliamjensen.github.io/portfolio-reinaldo/" target="_blank" rel="noreferrer">Abrir portfólio</a></p>
     </td>
     <td width="50%" valign="top">
       <h3>Node.js / NestJS APIs</h3>
       <p>APIs REST em Node.js e NestJS com validação, autenticação e estrutura em camadas.</p>
-      <p><a href="https://github.com/reinaldobarreto?tab=repositories" target="_blank" rel="noreferrer">Ver repositórios</a></p>
+      <p><a href="https://github.com/ethanliamjensen?tab=repositories" target="_blank" rel="noreferrer">Ver repositórios</a></p>
     </td>
   </tr>
   <tr>
@@ -325,21 +325,21 @@ resto do stack.
 ## GitHub analytics
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/reinaldobarreto/reinaldobarreto/output/metrics.svg" width="100%" alt="GitHub metrics" />
+  <img src="https://raw.githubusercontent.com/ethanliamjensen/ethanliamjensen/output/metrics.svg" width="100%" alt="GitHub metrics" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=reinaldobarreto&theme=transparent&background=0D1117&ring=777BB4&fire=FFD343&currStreakLabel=4C8CCB&sideLabels=E6EDF3&currStreakNum=E6EDF3&dates=8BA3C1&sideNums=E6EDF3&stroke=244B73&border=244B73" height="180" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=ethanliamjensen&theme=transparent&background=0D1117&ring=777BB4&fire=FFD343&currStreakLabel=4C8CCB&sideLabels=E6EDF3&currStreakNum=E6EDF3&dates=8BA3C1&sideNums=E6EDF3&stroke=244B73&border=244B73" height="180" alt="GitHub streak" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=reinaldobarreto&hide_border=true&bg_color=0D1117&color=E6EDF3&line=777BB4&point=FFD343&area=true&area_color=1D9E7A&title_color=4C8CCB" width="100%" alt="Contribution graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ethanliamjensen&hide_border=true&bg_color=0D1117&color=E6EDF3&line=777BB4&point=FFD343&area=true&area_color=1D9E7A&title_color=4C8CCB" width="100%" alt="Contribution graph" />
 </div>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/reinaldobarreto/reinaldobarreto/output/snake.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/reinaldobarreto/reinaldobarreto/output/snake-light.svg" />
-  <img src="https://raw.githubusercontent.com/reinaldobarreto/reinaldobarreto/output/snake.svg" width="100%" alt="Animated contribution snake" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ethanliamjensen/ethanliamjensen/output/snake.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ethanliamjensen/ethanliamjensen/output/snake-light.svg" />
+  <img src="https://raw.githubusercontent.com/ethanliamjensen/ethanliamjensen/output/snake.svg" width="100%" alt="Animated contribution snake" />
 </picture>
 
 ## Prioridades atuais
@@ -353,17 +353,17 @@ resto do stack.
 ## Contact
 
 <p align="center">
-  <a href="mailto:reinaldodevbarreto@gmail.com">
-    <img src="https://img.shields.io/badge/Email-reinaldodevbarreto%40gmail.com-777BB4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="mailto:ethan.liam.jensen.bs@gmail.com">
+    <img src="https://img.shields.io/badge/Email-ethan.liam.jensen.bs%40gmail.com-777BB4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://www.linkedin.com/in/reinaldobarreto/">
     <img src="https://img.shields.io/badge/LinkedIn-Reinaldo_Barreto-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://github.com/reinaldobarreto">
-    <img src="https://img.shields.io/badge/GitHub-@reinaldobarreto-0D1117?style=for-the-badge&logo=github&logoColor=FFD343" alt="GitHub" />
+  <a href="https://github.com/ethanliamjensen">
+    <img src="https://img.shields.io/badge/GitHub-@ethanliamjensen-0D1117?style=for-the-badge&logo=github&logoColor=FFD343" alt="GitHub" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=reinaldobarreto&label=PROFILE+VIEWS&color=777BB4&style=for-the-badge" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=ethanliamjensen&label=PROFILE+VIEWS&color=777BB4&style=for-the-badge" alt="Profile views" />
 </p>
