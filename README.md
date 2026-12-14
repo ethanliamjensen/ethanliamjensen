@@ -356,8 +356,8 @@ resto do stack.
   <a href="mailto:ethan.liam.jensen.bs@gmail.com">
     <img src="https://img.shields.io/badge/Email-ethan.liam.jensen.bs%40gmail.com-777BB4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://www.linkedin.com/in/reinaldobarreto/">
-    <img src="https://img.shields.io/badge/LinkedIn-Reinaldo_Barreto-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <a href="https://www.linkedin.com/in/ethanliamjensen/">
+    <img src="https://img.shields.io/badge/LinkedIn-Ethan_Liam_Jensen-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://github.com/ethanliamjensen">
     <img src="https://img.shields.io/badge/GitHub-@ethanliamjensen-0D1117?style=for-the-badge&logo=github&logoColor=FFD343" alt="GitHub" />
