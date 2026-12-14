@@ -2,7 +2,11 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=1000&color=777BB4&center=true&vCenter=true&width=980&lines=Analista+de+Sistemas+%7C+Desenvolvedor+de+Software;PHP+%7C+Laravel+%7C+Livewire+(SSR);Node.js+%7C+Java+%7C+C%2FC%2B%2B+%7C+Python;Suporte+t%C3%A9cnico+%7C+Infraestrutura" alt="Animated professional headline" />
 </div>
 
-<h1 align="center">Reinaldo Barreto</h1>
+<h1 align="center">Ethan Liam Jensen</h1>
+
+<p align="center">
+  <em>Registro civil atual: Reinaldo Barreto — alteração de nome em andamento.</em>
+</p>
 
 <p align="center">
   <strong>Analista de Sistemas • Desenvolvedor de Software</strong>
