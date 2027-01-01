@@ -68,7 +68,8 @@
         <b>Python</b> (3ª — <i>Process Automation</i>, <i>Excel VBA</i>, scripts e APIs).
       </p>
       <p>
-        No front end e mobile entrego interfaces responsivas e <b>PWA</b> com <b>TypeScript</b>,
+        No front end e mobile entrego interfaces responsivas e <b>PWA</b> 
+        com <b>TypeScript</b>,
         <b>JavaScript puro (HTML, CSS, Tailwind CSS)</b>, <b>React</b>, <b>Vue.js</b>, <b>Next.js</b>,
         <b>Angular</b>, <b>React Native (Expo)</b> e <b>Kotlin</b> — além de uso prático de
         <b>Artificial Intelligence (AI)</b> e noções de <b>Machine Learning (ML)</b> para agilizar
